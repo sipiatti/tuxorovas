@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tuxorovas"
+version = "0.1.0"
+description = "Pingvines labirintus rovásjelekkel – a Rováslabirintus Tuxo-stílusú feldolgozása"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Siposs Attila", email = "sipiatti@gmail.com" }]
+maintainers = [{ name = "Siposs Attila", email = "sipiatti@gmail.com" }]
+keywords = ["game", "maze", "rovás", "old hungarian", "runes", "education", "penguin", "linux", "pygame"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Games/Entertainment",
+    "Topic :: Education",
+    "Natural Language :: Hungarian",
+]
+# pygame 2.x (Debian/Ubuntu: python3-pygame) – pygame-ce works as well
+dependencies = ["pygame>=2.1"]
+
+[project.optional-dependencies]
+dev = ["cairosvg", "fonttools"]
+
+[project.scripts]
+tuxorovas = "tuxorovas.app:main"
+
+[tool.setuptools]
+packages = ["tuxorovas"]
+
+[tool.setuptools.package-data]
+tuxorovas = ["assets/fonts/*", "assets/icons/*.png", "assets/penguins/*.png", "assets/svg/*.svg",
+             "assets/tiles/*.png", "assets/runes/*.png", "assets/images/*.png", "assets/sounds/*.wav",
+             "assets/music/*.ogg", "assets/words.txt"]

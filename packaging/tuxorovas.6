@@ -1,0 +1,53 @@
+.TH TUXOROVAS 6 "2026-12-10" "tuxorovas @VERSION@" "Games"
+.SH NAME
+tuxorovas \- penguin maze game with Old Hungarian runes
+.SH SYNOPSIS
+.B tuxorovas
+.RB [ \-\-fullscreen ]
+.RB [ \-\-mute ]
+.RB [ \-\-version ]
+.RB [ \-h | \-\-help ]
+.SH DESCRIPTION
+.B tuxorovas
+is a maze and word game with a Hungarian user interface. Tux walks
+through eight mazes of growing size (13 by 13 up to 27 by 27). Each maze
+hides the rune stones of a secret Hungarian word, written with Old
+Hungarian (rov\('as) letters. When every stone is collected the padlock
+falls off the exit door; standing on or next to the door, type the word
+the stones spell and press Enter. A correct guess opens the door. The
+door can always be walked through, even while locked.
+.PP
+On Easy the Latin letter is shown under every collected stone and the
+first letter is revealed after three wrong guesses; on Hard only the
+runes are shown. Long consonants are two stones (meggy = m e gy gy).
+Any word of the level made of exactly the same stones is accepted.
+.SH OPTIONS
+.TP
+.B \-\-fullscreen
+Start in fullscreen mode.
+.TP
+.B \-\-mute
+Do not open the audio device (no music, no sound effects).
+.TP
+.B \-\-version
+Print the version and exit.
+.TP
+.BR \-h ", " \-\-help
+Show a short help and exit.
+.SH KEYS
+Arrow keys move, letters with Backspace and Enter make a guess, Esc
+returns to the menu (the game is saved and can be resumed exactly with
+Folytat\('as), F1 opens the help, M and S toggle music and sounds (not
+while typing), F11 toggles fullscreen.
+.SH FILES
+.TP
+.I ~/.local/share/tuxorovas/progress.json
+Settings, statistics and the saved game (or
+.IR $XDG_DATA_HOME/tuxorovas ,
+or
+.IR $TUXOROVAS_DATA_DIR ).
+.SH AUTHOR
+Siposs Attila <sipiatti@gmail.com>
+.SH LICENSE
+MIT (Expat); artwork and audio CC0 1.0; the bundled fonts are under the
+SIL Open Font License 1.1.

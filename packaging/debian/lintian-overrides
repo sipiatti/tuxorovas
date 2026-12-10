@@ -1,0 +1,13 @@
+# The game bundles its own OFL fonts (Baloo 2, Noto Sans Old Hungarian); the game loads them from its own directory.
+tuxorovas: font-in-non-font-package [usr/share/tuxorovas/tuxorovas/assets/fonts/*]
+tuxorovas: font-outside-font-dir [usr/share/tuxorovas/tuxorovas/assets/fonts/*]
+# The OFL licence texts are kept next to the bundled fonts, as the OFL requires them to travel with the fonts.
+tuxorovas: package-contains-documentation-outside-usr-share-doc [usr/share/tuxorovas/tuxorovas/assets/fonts/OFL-Baloo2.txt]
+tuxorovas: package-contains-documentation-outside-usr-share-doc [usr/share/tuxorovas/tuxorovas/assets/fonts/OFL-NotoSansOldHungarian.txt]
+# The word list is game data, not documentation.
+tuxorovas: package-contains-documentation-outside-usr-share-doc [usr/share/tuxorovas/tuxorovas/assets/words.txt]
+# The real launcher is /usr/games/tuxorovas; /usr/bin/tuxorovas is only a compatibility symlink
+# so the command works even where /usr/games is not on PATH.
+tuxorovas: package-section-games-but-has-usr-bin
+# Python package directory inside the private module dir (/usr/share/<pkg>/<pkg>/), the usual layout.
+tuxorovas: repeated-path-segment tuxorovas [usr/share/tuxorovas/tuxorovas/]

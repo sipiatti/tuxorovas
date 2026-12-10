@@ -1,0 +1,21 @@
+Package: tuxorovas
+Version: @VERSION@
+Architecture: all
+Maintainer: @MAINTAINER@
+Installed-Size: @INSTALLED_SIZE@
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1)
+Section: games
+Priority: optional
+Homepage: https://github.com/sipiatti/tuxorovas
+Description: penguin maze game with Old Hungarian runes (Hungarian only)
+ TuxoRovás is a cheerful maze and word game: lead Tux the rune master
+ penguin through eight growing mazes. Pick up the rune stones scattered
+ in each maze; when all are collected the padlock falls off the exit
+ door, and typing the Hungarian word the stones spell opens it.
+ .
+ The stones show real Old Hungarian (rovás) letters from the Noto Sans
+ Old Hungarian font. Easy shows the Latin letter under each collected
+ stone, Hard shows only the runes. The help screen has the full rovás
+ alphabet and the Tatárlaka disc. Features 240 common Hungarian words,
+ exact resume of an unfinished level, sound effects and music. The user
+ interface is in Hungarian only.

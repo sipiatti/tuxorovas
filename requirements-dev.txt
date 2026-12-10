@@ -1,0 +1,5 @@
+-r requirements.txt
+cairosvg     # only for tools/make_assets.py
+fonttools    # only for tools/make_assets.py (rovás glyph outlines)
+# optional: spylls (pure Python Hunspell) for a full spell check in tools/validate_words.py
+# tests: python3 -m unittest (standard library, no extra package)

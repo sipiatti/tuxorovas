@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=TuxoRovás
+GenericName=Rovásos labirintusjáték
+Comment=Vezesd ki Tuxot a labirintusból: gyűjtsd össze a rovásköveket, és fejtsd meg a szót!
+Exec=tuxorovas
+Icon=tuxorovas
+Terminal=false
+Categories=Game;LogicGame;
+Keywords=rovás;rovásírás;székely;labirintus;szójáték;pingvin;
